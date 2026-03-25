@@ -1,0 +1,14 @@
+{
+  "name": "astro-con-murena-functions",
+  "description": "Cloud Functions for Astro Con Murena — premium gate",
+  "main": "index.js",
+  "engines": {
+    "node": "18"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.11.0",
+    "firebase-functions": "^4.5.0",
+    "openai": "^6.31.0"
+  },
+  "private": true
+}

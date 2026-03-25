@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "190178528465",
+    "firebase_url": "https://astro-con-murena-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "astro-con-murena",
+    "storage_bucket": "astro-con-murena.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:190178528465:android:7a453df49c162c71bf09f0",
+        "android_client_info": {
+          "package_name": "com.astromurena.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "190178528465-f9pslee491aj8s9bkj6d48emdqit6bki.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBltOjFljEhS6webWJxy6cP2Xtf7DseXHw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "190178528465-f9pslee491aj8s9bkj6d48emdqit6bki.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

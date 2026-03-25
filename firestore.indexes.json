@@ -1,0 +1,45 @@
+{
+  " indexes\: [
+ {
+ \collectionGroup\: \chats\,
+ \queryScope\: \COLLECTION\,
+ \fields\: [
+ { \fieldPath\: \user_id\, \order\: \ASCENDING\ },
+ { \fieldPath\: \timestamp\, \order\: \DESCENDING\ }
+ ]
+ },
+ {
+ \collectionGroup\: \consultations\,
+ \queryScope\: \COLLECTION\,
+ \fields\: [
+ { \fieldPath\: \userId\, \order\: \ASCENDING\ },
+ { \fieldPath\: \scheduledAt\, \order\: \DESCENDING\ }
+ ]
+ },
+ {
+ \collectionGroup\: \birth_charts\,
+ \queryScope\: \COLLECTION\,
+ \fields\: [
+ { \fieldPath\: \user_id\, \order\: \ASCENDING\ },
+ { \fieldPath\: \created_at\, \order\: \DESCENDING\ }
+ ]
+ },
+ {
+ \collectionGroup\: \daily_predictions\,
+ \queryScope\: \COLLECTION\,
+ \fields\: [
+ { \fieldPath\: \sign\, \order\: \ASCENDING\ },
+ { \fieldPath\: \date\, \order\: \ASCENDING\ }
+ ]
+ },
+ {
+ \collectionGroup\: \payments\,
+ \queryScope\: \COLLECTION\,
+ \fields\: [
+ { \fieldPath\: \userId\, \order\: \ASCENDING\ },
+ { \fieldPath\: \createdAt\, \order\: \DESCENDING\ }
+ ]
+ }
+ ],
+ \fieldOverrides\: []
+}
